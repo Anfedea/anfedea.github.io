@@ -1,6 +1,6 @@
 const text1 = " Hi there! ";
 const text2Green = "News! ";
-const text2Normal = "Next 13th of June the BOHR-UPAC group organises the Workshop: Schematizing the Observer: Theory, Experiment, and Epistemic Practice, check our webpage for more info! ";
+const text2Normal = "I have been awarded an ESPRIT Fellowship! From 1 April 2027 I will be carrying out my project at the University of Salzburg. ";
 const consoleElement = document.getElementById("console");
 let i = 0; // Counter for the first line
 let j = 0; // Counter for the green part of the second line
