@@ -1,6 +1,6 @@
 const text1 = " Hi there! ";
 const text2Green = "News! ";
-const text2Normal = "I have been awarded an ESPRIT Fellowship! From 1 April 2027 I will be carrying out my project at the University of Salzburg. ";
+const text2Normal = "I have been awarded an ESPRIT Fellowship! From 1 April 2027 I will be carrying out my project on the philosophy of quantum experiments at the University of Salzburg. ";
 const consoleElement = document.getElementById("console");
 let i = 0; // Counter for the first line
 let j = 0; // Counter for the green part of the second line
